@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <radialGradient id="space"><stop stop-color="#17172c"/><stop offset=".55" stop-color="#0b0c16"/><stop offset="1" stop-color="#07080d"/></radialGradient>
+    <radialGradient id="violet"><stop stop-color="#aa72dd" stop-opacity=".48"/><stop offset=".33" stop-color="#6b4ca9" stop-opacity=".25"/><stop offset="1" stop-color="#51417e" stop-opacity="0"/></radialGradient>
+    <radialGradient id="blue"><stop stop-color="#65a9dc" stop-opacity=".36"/><stop offset=".4" stop-color="#416ba6" stop-opacity=".2"/><stop offset="1" stop-color="#416ba6" stop-opacity="0"/></radialGradient>
+    <radialGradient id="rose"><stop stop-color="#d675b5" stop-opacity=".24"/><stop offset="1" stop-color="#d675b5" stop-opacity="0"/></radialGradient>
+    <linearGradient id="horizon" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#9e72c3" stop-opacity="0"/><stop offset=".5" stop-color="#a878d2" stop-opacity=".24"/><stop offset="1" stop-color="#6fa7d0" stop-opacity="0"/></linearGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="54"/></filter>
+    <filter id="soft"><feGaussianBlur stdDeviation="17"/></filter>
+    <pattern id="stars" width="173" height="137" patternUnits="userSpaceOnUse">
+      <circle cx="17" cy="30" r=".8" fill="#e5dcff" opacity=".6"/><circle cx="81" cy="15" r=".55" fill="#a8c8ff" opacity=".65"/><circle cx="141" cy="63" r=".75" fill="#e1caff" opacity=".46"/><circle cx="48" cy="111" r=".65" fill="#bddbff" opacity=".52"/><circle cx="119" cy="126" r=".45" fill="#fff" opacity=".45"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#space)"/>
+  <g filter="url(#blur)">
+    <ellipse cx="280" cy="575" rx="370" ry="240" fill="url(#violet)" transform="rotate(-27 280 575)"/>
+    <ellipse cx="1210" cy="625" rx="450" ry="265" fill="url(#blue)" transform="rotate(24 1210 625)"/>
+    <ellipse cx="860" cy="480" rx="350" ry="170" fill="url(#rose)" transform="rotate(-12 860 480)"/>
+  </g>
+  <path d="M-60 700C250 560 355 810 610 685s360-244 560-95 330 76 520-95" fill="none" stroke="url(#horizon)" stroke-width="125" filter="url(#soft)"/>
+  <path d="M-40 745C250 608 360 843 630 716s350-245 563-91 324 70 480-83" fill="none" stroke="#a5a3e8" stroke-opacity=".12" stroke-width="2"/>
+  <rect width="1600" height="1000" fill="url(#stars)" opacity=".83"/>
+  <rect width="1600" height="1000" fill="#07080c" opacity=".22"/>
+</svg>

@@ -1,0 +1,8 @@
+{
+  "name": "imron-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "IMRON AI platform starter",
+  "engines": { "node": ">=20" },
+  "scripts": { "start": "node server.js" }
+}

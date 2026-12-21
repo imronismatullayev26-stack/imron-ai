@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0b0c11"><meta name="description" content="IMRON AI — пространство для диалогов, кода, письма и обучения.">
+  <title>IMRON AI — интеллектуальное пространство</title><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="/" aria-label="IMRON AI, главная"><span class="brand-mark"><svg viewBox="0 0 30 30" aria-hidden="true"><path d="M7.5 20.5 15 6l7.5 14.5M10 16h10M22 23l2 1-2 1-1 2-1-2-2-1 2-1 1-2 1 2Z"/></svg></span><span class="brand-word">IMRON<span>AI</span></span></a>
+      <button class="new-chat" id="newChat"><span class="plus">＋</span><span>Новый чат</span><kbd>⌘ K</kbd></button>
+      <div class="nav-label">РАБОЧЕЕ ПРОСТРАНСТВО</div>
+      <nav class="nav-list" aria-label="AI-инструменты">
+        <button class="nav-item active" data-mode="chat"><span class="nav-icon"><svg viewBox="0 0 24 24"><path d="M20 11.5a7.5 7.5 0 0 1-7.5 7.5H6l-3 2v-7.5A7.5 7.5 0 1 1 20 11.5Z"/><path d="M8 12h.01M12 12h.01M16 12h.01"/></svg></span>AI Chat</button>
+        <button class="nav-item" data-mode="coder"><span class="nav-icon"><svg viewBox="0 0 24 24"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M14 5l-4 14"/></svg></span>AI Coder <span class="pro">PRO</span></button>
+        <button class="nav-item" data-mode="writer"><span class="nav-icon"><svg viewBox="0 0 24 24"><path d="M4 20h4l11.5-11.5a2.8 2.8 0 0 0-4-4L4 16v4Z"/><path d="m14 6 4 4M13 20h7"/></svg></span>AI Writer</button>
+        <button class="nav-item" data-mode="study"><span class="nav-icon"><svg viewBox="0 0 24 24"><path d="m3 8 9-5 9 5-9 5-9-5Z"/><path d="M7 11v5c3.2 2.5 6.8 2.5 10 0v-5M21 8v7"/></svg></span>AI Study</button>
+      </nav>
+      <section class="history" aria-label="История диалогов"><div class="section-caption"><span>НЕДАВНИЕ</span><button id="clearHistory" class="clear-history" title="Очистить историю" aria-label="Очистить историю">···</button></div><div id="historyList" class="history-list"></div><div class="history-empty" id="historyEmpty">Здесь появятся ваши диалоги</div></section>
+      <div class="sidebar-bottom"><div class="account-avatar">I</div><div class="account-copy"><strong>Моё пространство</strong><span id="connectionStatus">Проверяем подключение…</span></div><button class="more-button" title="Статус подключения" aria-label="Статус подключения">•••</button></div>
+    </aside>
+    <main class="main-panel">
+      <header class="topbar"><button class="mobile-menu" id="mobileMenu" aria-label="Открыть меню"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button><div class="top-title" id="topTitle">AI Chat</div><div class="top-actions"><span class="system-badge"><i class="online-dot"></i><span class="status-label" id="topStatus">Проверка системы</span></span><span class="top-divider"></span><button class="avatar-small" title="Моё пространство">I</button></div></header>
+      <div class="content" id="content">
+        <section class="welcome empty-state" id="welcome" aria-label="Новый диалог">
+          <div class="empty-mark" aria-hidden="true">✦</div>
+          <h1>Чем могу помочь?</h1>
+        </section>
+        <section class="workspace hidden" id="workspace" aria-label="Диалог"><div class="messages" id="messages" aria-live="polite"></div><div id="resultArea"></div></section>
+      </div>
+      <div class="composer-wrap" id="composerWrap"><div class="quota-note" id="quotaNote" role="status">AI использует дневную квоту Cloudflare; запросы могут временно ограничиваться.</div><div class="composer"><div id="attachmentList" class="attachment-list" aria-live="polite"></div><textarea id="promptInput" rows="1" placeholder="Спросите что угодно…" aria-label="Сообщение"></textarea><div class="composer-tools"><div class="tool-group"><button class="tool-button" id="attachButton" title="Прикрепить текстовый или кодовый файл"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg><span>Прикрепить</span></button><input id="fileInput" type="file" hidden multiple accept=".txt,.md,.json,.csv,.js,.ts,.jsx,.tsx,.html,.css,.py,.java,.c,.cpp,.h,.cs,.go,.rs,.php,.sql,.yaml,.yml,.xml,.sh,.ps1,.log"><span class="tool-divider"></span><span class="model-select" id="composerHint">IMRON AI <span>⌄</span></span></div><div class="send-group"><button class="voice-button" id="voiceButton" title="Голосовой ввод" aria-label="Голосовой ввод"><svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3m-4 0h8"/></svg></button><button class="send-button" id="sendButton" title="Отправить" aria-label="Отправить"><svg viewBox="0 0 24 24"><path d="M12 19V5m-6 6 6-6 6 6"/></svg></button></div></div></div></div>
+    </main>
+  </div><div class="toast" id="toast" role="status"></div><script src="app.js" defer></script>
+</body></html>
