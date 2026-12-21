@@ -33,7 +33,9 @@ function appendMessage(role, content, host = $('#messages')) {
     const text = parts[i]; if (text) { const p = document.createElement('p'); p.textContent = text.trim(); body.append(p); }
     if (i + 2 < parts.length) { const pre = document.createElement('pre'); const code = document.createElement('code'); code.textContent = parts[i + 2].replace(/\n$/, ''); if (parts[i + 1]) code.dataset.language = parts[i + 1]; pre.append(code); body.append(pre); }
   }
-  row.append(avatar, body); host.append(row); return row;
+  row.append(avatar, body); host.append(row);
+  if (host === $('#messages')) requestAnimationFrame(() => { const workspace = $('#workspace'); workspace.scrollTop = workspace.scrollHeight; });
+  return row;
 }
 function openChat(id) { const chat = state.chats.find(c => c.id === id); if (!chat) return; state.activeId = id; selectMode(chat.mode || 'chat'); renderHistory(); }
 function newChat() { state.activeId = null; state.attachments = []; renderAttachments(); $('#messages').replaceChildren(); $('#resultArea').replaceChildren(); $('#workspace').classList.add('hidden'); $('#welcome').classList.remove('hidden'); $('#promptInput').value = ''; selectMode('chat'); $('#workspace').classList.add('hidden'); $('#welcome').classList.remove('hidden'); }

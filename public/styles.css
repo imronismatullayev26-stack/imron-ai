@@ -6,3 +6,6 @@
 .empty-state{flex:1;min-height:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;text-align:center;animation:rise .45s ease both}.empty-mark{width:52px;height:52px;border:1px solid #6d5d92;border-radius:16px;display:grid;place-items:center;background:linear-gradient(145deg,#272137,#141620);color:#c7adff;font-size:23px;box-shadow:0 0 36px #a989ff22,inset 0 1px #ffffff20}.empty-state h1{margin:0;color:#eeeaf6;font:500 clamp(28px,4vw,39px)/1.2 var(--display);letter-spacing:-1.7px}.workspace{flex:1;min-height:0;width:100%;max-width:920px;margin:0 auto;animation:rise .3s ease both}.workspace.hidden{display:none}.messages{gap:24px}.message-body{font-size:14px;line-height:1.75}.composer{width:min(100%,820px)}@media(max-width:760px){.content{padding:35px 20px 140px}.workspace{max-width:100%}.empty-state h1{font-size:30px}}
 .quota-note{width:min(100%,820px);margin:0 auto 7px;padding:0 8px;text-align:center;color:#9b98a6;font-size:9px;line-height:1.4}
 @media(max-width:420px){.quota-note{font-size:8px;margin-bottom:5px}}
+
+/* Keep long conversations scrollable above the fixed message composer. */
+.workspace:not(.hidden){overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;scrollbar-width:thin;scrollbar-color:#494453 transparent;padding:4px 12px 8px}
